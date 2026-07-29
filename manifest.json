@@ -1,0 +1,11 @@
+{
+  "name": "CatatKu - Keuangan Pribadi",
+  "short_name": "CatatKu",
+  "description": "Aplikasi pencatat keuangan pribadi sederhana",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": []
+}
